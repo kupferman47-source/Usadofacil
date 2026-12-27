@@ -55,7 +55,7 @@ export const LinkFormModal: React.FC<LinkFormModalProps> = ({
   const [slug, setSlug] = useState(editingLink?.slug || '');
   const [slugManuallyEdited, setSlugManuallyEdited] = useState(Boolean(editingLink));
   const [subtitle, setSubtitle] = useState(
-    editingLink?.subtitle || 'Informe seu WhatsApp abaixo para falar com nossa equipe em Paraíso do Tocantins.'
+    editingLink?.subtitle || 'Informe seu WhatsApp abaixo para encontrar veículos particulares e de lojas em Paraíso do Tocantins.'
   );
   const [destinationPhone, setDestinationPhone] = useState(
     editingLink?.destinationPhone || defaultWhatsapp || '5566996809480'

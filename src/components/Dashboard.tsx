@@ -345,8 +345,8 @@ export const Dashboard: React.FC<DashboardProps> = ({ user, onTestLink }) => {
       await setDoc(doc(db, 'publicLinks', quickSlug), {
         slug: quickSlug,
         ownerId: uid,
-        title: 'Usado Fácil — Atendimento Veículos',
-        subtitle: 'Informe seu WhatsApp abaixo para falar com nossa equipe em Paraíso do Tocantins.',
+        title: 'Usado Fácil — Veículos em Paraíso do Tocantins',
+        subtitle: 'Informe seu WhatsApp abaixo para encontrar veículos particulares e de lojas em Paraíso do Tocantins.',
         destinationPhone: targetPhone,
         defaultMessage: 'Olá, tudo bem? Vim pelo Instagram da Usado Fácil, gostaria de adquirir um veículo!',
         captureMode: 'capture_lead',

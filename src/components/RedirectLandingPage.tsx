@@ -508,10 +508,10 @@ export const RedirectLandingPage: React.FC<RedirectLandingPageProps> = ({
               </span>
               <ShieldCheck className="w-4 h-4 text-amber-400 shrink-0" aria-hidden="true" />
             </div>
-            <p className="text-xs text-zinc-400 mt-0.5 truncate">
-              Classificados de confiança · Carros e motos
+            <p className="text-xs text-zinc-300 mt-0.5 leading-snug">
+              Veículos particulares e de lojas
             </p>
-            <p className="inline-flex items-center gap-1 text-xs font-medium text-amber-400 mt-1">
+            <p className="inline-flex items-center gap-1 text-xs font-semibold text-amber-400 mt-1">
               <MapPin className="w-3 h-3 shrink-0" />
               <span>Paraíso do Tocantins - TO</span>
             </p>
@@ -519,13 +519,17 @@ export const RedirectLandingPage: React.FC<RedirectLandingPageProps> = ({
         </div>
 
         {/* Highlights */}
-        <ul className="grid grid-cols-1 gap-2 text-xs text-zinc-300 pb-1">
-          <li className="flex items-center gap-2">
-            <Check className="w-3.5 h-3.5 text-amber-400 shrink-0" aria-hidden="true" />
-            <span>Classificados de confiança · Carros e motos seminovos</span>
+        <ul className="grid grid-cols-1 gap-2 text-xs text-zinc-200 pb-1">
+          <li className="flex items-start gap-2">
+            <Check className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
+            <span>Classificados de veículos em Paraíso do Tocantins - TO</span>
           </li>
-          <li className="flex items-center gap-2">
-            <Check className="w-3.5 h-3.5 text-amber-400 shrink-0" aria-hidden="true" />
+          <li className="flex items-start gap-2">
+            <Check className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
+            <span>Carros e motos de particulares e lojas parceiras</span>
+          </li>
+          <li className="flex items-start gap-2">
+            <Check className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
             <span>Compra, venda e troca · Atendimento direto via WhatsApp</span>
           </li>
         </ul>
