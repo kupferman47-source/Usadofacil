@@ -1,0 +1,8 @@
+{
+  "name": "Usado Facil Leads",
+  "description": "Gerador de links de redirecionamento para WhatsApp com registro de números em banco de dados e exportação para Meta Pixel e CAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
